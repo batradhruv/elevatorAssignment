@@ -4,7 +4,8 @@ A discrete-time Destination Dispatch elevator simulator supporting configurable 
 
 ## Simulation Walkthrough
 
-![ShaftLab Simulation Walkthrough](public/demo/shaftlab_simulation_demo.gif)
+[shaftlab_simulation_demo.webm](https://github.com/user-attachments/assets/f2f107c4-e228-4a02-8b8e-fa1ee3955026)
+
 
 
 ## Running on Windows (PowerShell / Command Prompt)
