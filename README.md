@@ -2,6 +2,12 @@
 
 A discrete-time Destination Dispatch elevator simulator supporting configurable elevator banks, floor counts, car capacities, multiple scheduling algorithms, express sky-lobby routing, timestamped position logging, and passenger statistics.
 
+## Simulation Walkthrough
+
+![ShaftLab Simulation Walkthrough](public/demo/shaftlab_simulation_demo.gif)
+
+*Recording of ShaftLab running Morning Up-Peak Rush (live multi-shaft dispatch, passenger boarding/drop-offs, summary statistics, and space-time trajectory analytics). Full video: [`public/demo/shaftlab_simulation_demo.webm`](public/demo/shaftlab_simulation_demo.webm).*
+
 ## Running on Windows (PowerShell / Command Prompt)
 
 This Python implementation uses **only the Python standard library** (Python 3.9+), so there are no external packages to install and no Unix-specific dependencies.
