@@ -1,11 +1,13 @@
 # Destination Dispatch Elevator System Simulation
 
-A discrete-time Destination Dispatch elevator simulator supporting configurable elevator banks, floor counts, car capacities, multiple scheduling algorithms, express sky-lobby routing, timestamped position logging, and passenger statistics.
+A discrete-time Destination Dispatch elevator simulator supporting configurable elevator banks, floor counts, car capacities, multiple scheduling algorithms, express sky-lobby routing, timestamped position logging, and passenger statistics. This project has bundled python code that simulates the elevator algrothims. As a bonus I also added a webpage for a more visual view of how elevators would work and how algorithms perform when we toggle various parameters. 
+
+## Shaftlab Simulation Website
+https://shaftlab-destination-dispatch-elevator-simulator.ai.studio/
 
 ## Simulation Walkthrough
 
 [shaftlab_simulation_demo.webm](https://github.com/user-attachments/assets/f2f107c4-e228-4a02-8b8e-fa1ee3955026)
-
 
 
 ## Running on Windows (PowerShell / Command Prompt)
@@ -29,14 +31,6 @@ py -3 elevator_sim.py --input requests.csv --elevators 4 --floors 55 --capacity 
 
 *(If `py` is not on PATH, use `python elevator_sim.py ...`.)*
 
-### Running the Web Workbench Locally on Windows
-
-```powershell
-npm install
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser.
 
 ## Scheduling Algorithm Benchmarks (ShaftLab Reference Results)
 
